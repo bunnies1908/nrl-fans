@@ -7,6 +7,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Arrange files
+        run: |
+          mkdir -p src/main/java/com/nrlfans/client src/main/resources/data/nrlfans
+          mv FanModel.java FanRenderState.java FanRenderer.java NrlFansClient.java src/main/java/com/nrlfans/client/ || true
+          mv ./*.java src/main/java/com/nrlfans/ || true
+          mv fabric.mod.json src/main/resources/ || true
+          mv teams.json src/main/resources/data/nrlfans/ || true
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
