@@ -1,0 +1,45 @@
+[
+ {"id":"broncos","name":"Brisbane Broncos","primary":"#6B1D3F","secondary":"#FDB913","tertiary":"#FFFFFF","pattern":"chevron","dye":"red"},
+ {"id":"raiders","name":"Canberra Raiders","primary":"#7AC143","secondary":"#FFFFFF","tertiary":"#0A2240","pattern":"chevron","dye":"lime"},
+ {"id":"bulldogs","name":"Canterbury-Bankstown Bulldogs","primary":"#0057B8","secondary":"#FFFFFF","tertiary":"#0057B8","pattern":"hoops","dye":"blue"},
+ {"id":"sharks","name":"Cronulla-Sutherland Sharks","primary":"#00A0DD","secondary":"#111111","tertiary":"#FFFFFF","pattern":"vstripe","dye":"light_blue"},
+ {"id":"dolphins","name":"Dolphins","primary":"#D71920","secondary":"#FFFFFF","tertiary":"#D71920","pattern":"vhalf","dye":"red"},
+ {"id":"titans","name":"Gold Coast Titans","primary":"#00B2A9","secondary":"#FDB913","tertiary":"#002B5C","pattern":"chevron","dye":"cyan"},
+ {"id":"seaeagles","name":"Manly-Warringah Sea Eagles","primary":"#6F1D46","secondary":"#FFFFFF","tertiary":"#6F1D46","pattern":"vstripe","dye":"red"},
+ {"id":"storm","name":"Melbourne Storm","primary":"#5C2D91","secondary":"#FDB913","tertiary":"#0A1E4B","pattern":"chevron","dye":"purple"},
+ {"id":"knights","name":"Newcastle Knights","primary":"#00539F","secondary":"#ED1C24","tertiary":"#FFFFFF","pattern":"hoops","dye":"blue"},
+ {"id":"warriors","name":"New Zealand Warriors","primary":"#1A1A1A","secondary":"#A7A9AC","tertiary":"#FFFFFF","pattern":"vstripe","dye":"black"},
+ {"id":"cowboys","name":"North Queensland Cowboys","primary":"#002B5C","secondary":"#FDB913","tertiary":"#FFFFFF","pattern":"vhalf","dye":"blue"},
+ {"id":"eels","name":"Parramatta Eels","primary":"#0072CE","secondary":"#FDB913","tertiary":"#FFFFFF","pattern":"chevron","dye":"blue"},
+ {"id":"panthers","name":"Penrith Panthers","primary":"#111111","secondary":"#FFFFFF","tertiary":"#111111","pattern":"vhalf","dye":"black"},
+ {"id":"rabbitohs","name":"South Sydney Rabbitohs","primary":"#006A4D","secondary":"#E21836","tertiary":"#FFFFFF","pattern":"hoops","dye":"green"},
+ {"id":"dragons","name":"St George Illawarra Dragons","primary":"#E21836","secondary":"#FFFFFF","tertiary":"#E21836","pattern":"chevron","dye":"red"},
+ {"id":"roosters","name":"Sydney Roosters","primary":"#002B5C","secondary":"#E21836","tertiary":"#FFFFFF","pattern":"chevron","dye":"blue"},
+ {"id":"tigers","name":"Wests Tigers","primary":"#F68B1F","secondary":"#111111","tertiary":"#FFFFFF","pattern":"vhalf","dye":"orange"},
+ {"id":"bears","name":"Perth Bears","primary":"#D4121A","secondary":"#111111","tertiary":"#FFFFFF","pattern":"hoops","dye":"red"}
+]
+
+File 2: fabric.mod.json
+
+Click Add file > Create new file again.
+Name it fabric.mod.json.
+Paste this, then click Commit changes:
+{
+  "schemaVersion": 1,
+  "id": "nrlfans",
+  "version": "${version}",
+  "name": "NRL Fans",
+  "description": "Animated NRL crowd fans, flags and posters for every 2027 NRL club.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nrlfans.NrlFansMod"],
+    "client": ["com.nrlfans.client.NrlFansClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
